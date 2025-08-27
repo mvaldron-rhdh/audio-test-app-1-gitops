@@ -1,0 +1,7 @@
+apiVersion: v1
+kind: ConfigMap
+metadata:
+  name: audio-test-app-1-model-config
+data:
+  MODEL_ENDPOINT: "https://ollama-model-service-apicast-production.apps.domain.com"
+  MODEL_NAME: ""
