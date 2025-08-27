@@ -12,5 +12,5 @@ spec:
   template:
     spec:
       containers:
-        - image: quay.io/redhat-ai-dev/ai-template-bootstrap-app:latest # use pre-built to bootstrap
+        - image: quay.io/mvaldron-rhdh/audio-test-app-1:a4c010203e7fedcf25738f6ed8b7b5f58165a5e5@sha256:bd616ace974f66dd89b89379544e3addaa16d17d9dc6b2ab955c3db5a4e4ea1f # use pre-built to bootstrap
           name: app-inference
